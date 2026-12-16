@@ -1,0 +1,16 @@
+,gain_share
+log_dist,0.7454
+hav,0.2158
+road_ratio,0.0127
+pickup_lon,0.008
+equip,0.0062
+delivery_lon,0.0054
+qs,0.0031
+weight,0.0012
+mi_day,0.0007
+pickup_lat,0.0005
+delivery_lat,0.0004
+mi,0.0004
+mi_dev,0.0
+w_cap,0.0
+w_missing,0.0

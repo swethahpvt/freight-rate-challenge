@@ -1,0 +1,5 @@
+model,scope,MAE,RMSE,MAPE_pct,MdAPE_pct
+Baseline (median rate/mile),all labels,137.64,636.35,6.3,3.29
+Baseline (median rate/mile),clean labels,83.29,114.08,3.81,3.23
+LightGBM (final model),all labels,126.26,635.28,5.59,2.78
+LightGBM (final model),clean labels,71.89,98.8,3.17,2.74
